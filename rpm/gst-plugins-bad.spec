@@ -6,7 +6,7 @@
 
 Summary:     GStreamer streaming media framework "bad" plug-ins
 Name:        %{gstreamer}%{majorminor}-plugins-bad
-Version:     1.28.6
+Version:     1.28.10
 Release:     1
 License:     LGPLv2+
 URL:         https://github.com/sailfishos/gst-plugins-bad
