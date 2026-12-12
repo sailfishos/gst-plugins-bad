@@ -20,7 +20,7 @@ This reverts commit 05d239f63131d832509cead0957ddb3c63a0099d.
  2 files changed, 2 insertions(+), 2 deletions(-)
 
 diff --git a/subprojects/gst-plugins-bad/docs/plugins/gst_plugins_cache.json b/subprojects/gst-plugins-bad/docs/plugins/gst_plugins_cache.json
-index be922342e112ee6426a54314a159a175268137ba..573df8add9e11d7e6eb22eee42613d9a040c67f8 100644
+index 95c4a5bf724d3dffeadbb91b4ad3a16fe28f8fe8..2ecb18ec9d254d95b864396dd515ad3fa09feb40 100644
 --- a/subprojects/gst-plugins-bad/docs/plugins/gst_plugins_cache.json
 +++ b/subprojects/gst-plugins-bad/docs/plugins/gst_plugins_cache.json
 @@ -42858,7 +42858,7 @@
@@ -33,7 +33,7 @@ index be922342e112ee6426a54314a159a175268137ba..573df8add9e11d7e6eb22eee42613d9a
          },
          "filename": "gstjpegformat",
 diff --git a/subprojects/gst-plugins-bad/gst/jpegformat/gstjpegparse.c b/subprojects/gst-plugins-bad/gst/jpegformat/gstjpegparse.c
-index c7a711c0d9f10edfea558ba07657fdd21c6da21a..e907ff54addb00f4cd72efea1c87521bdeb70c82 100644
+index 251bf4ec63329e7a38c868ee9e28cd1420a36a06..6985ca940d29baf06187c3d61f0863c979f5bdef 100644
 --- a/subprojects/gst-plugins-bad/gst/jpegformat/gstjpegparse.c
 +++ b/subprojects/gst-plugins-bad/gst/jpegformat/gstjpegparse.c
 @@ -107,7 +107,7 @@ static gboolean gst_jpeg_parse_stop (GstBaseParse * parse);
